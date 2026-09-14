@@ -1,265 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Devdan Dey - Academic Portfolio</title>
+  <title>Devdan Dey - Ph.D. Researcher at IIT Bombay</title>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Bootstrap & FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Minimalist Academic Font (Open Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 
   <style>
-    /* Offset for fixed navbar */
     body {
-      padding-top: 56px;
-      position: relative;
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 400;
+      color: #333;
+      background-color: #ffffff;
+      padding-top: 60px;
     }
-
-    /* Section padding */
+    h1, h2, h3, h4, h5 {
+      font-weight: 300;
+    }
+    .header-title {
+      font-size: 3rem;
+      color: #111;
+      margin-bottom: 20px;
+    }
+    .nav-links {
+      margin-bottom: 60px;
+    }
+    .nav-links a {
+      color: #555;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.1rem;
+    }
+    .nav-links a:hover {
+      color: #000;
+    }
     section {
-      padding: 60px 0;
+      padding: 40px 0;
     }
-
-   #education .card {
-      height: 100%; /* Makes cards in a row the same height */
+    .content-container {
+      max-width: 900px;
+      margin: 0 auto;
     }
-    
-    .publication-card {
-      margin-bottom: 1.5rem;
+    .pub-title {
+      font-size: 1.1rem;
+      color: #0056b3;
+      text-decoration: none;
     }
-    
+    .pub-title:hover {
+      text-decoration: underline;
+    }
+    .news-date {
+      font-style: italic;
+      font-weight: 600;
+      margin-right: 10px;
+    }
     .contact-icons a {
-        font-size: 2.5rem;
-        margin: 0 0.5rem;
+      font-size: 2rem;
+      margin: 0 0.5rem;
+      color: #555;
+    }
+    .contact-icons a:hover {
+      color: #000;
     }
   </style>
 </head>
 
-<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+<body>
 
-  <nav id="navbar-main" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <header class="text-center">
     <div class="container">
-      <a class="navbar-brand" href="#">Devdan Dey</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="#about">Research</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#publications">Publications</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#education">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#contact">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <header class="bg-light py-5 text-center">
-    <div class="container">
-      <h1 class="display-4">Devdan Dey</h1>
-      <p class="lead">Ph.D. Student in Computer Science at IIT Bombay</p>
-      <div class="mt-4">
-        <a href="mailto:23d0365@iitb.ac.in" class="text-dark mx-2" title="Email">
-          <i class="fas fa-envelope fa-2x"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/Linkedin" class="text-dark mx-2" title="LinkedIn"> <i class="fab fa-linkedin fa-2x"></i>
-        </a>
-       <!-- <span class="text-dark mx-2" title="Phone">
-          <i class="fas fa-phone fa-2x"></i> +91 7908402299
-        </span> -->
+      <h1 class="header-title">Devdan Dey</h1>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#news">News</a>
+        <a href="#service">Service</a>
       </div>
     </div>
   </header>
 
   <section id="about">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-8 mx-auto text-center">
-          <h2 class="mb-4">Research Interests</h2>
-          <p class="lead">My primary research interests lie in <strong>Combinatorial Optimization</strong>, with a focus on designing <em>on-line, streaming, and approximation algorithms</em>.</p>
-          <p>I am motivated by questions that connect the fields of <em>Computational Geometry</em> and <em>Machine Learning Theory</em>. My current research direction includes sequential decision-making (e.g., multi-armed bandits, online sorting), online geometric data analysis (e.g., streaming clustering, online epsilon nets), and core geometric optimization (e.g., variants of the Traveling Salesman Problem with Neighborhoods (TSPN)).</p>
+    <div class="container content-container">
+      <div class="row align-items-center">
+        <div class="col-lg-12">
+          <p class="lead mb-4">I am a Ph.D. student in Computer Science at IIT Bombay, advised by <a href ="https://sites.google.com/view/homepage-of-sujoy-bhore/home" target="_blank">Prof. Sujoy Bhore</a>.</p>
+          <p>My research explores the intersection of <strong>Combinatorial Optimization</strong> and <strong>Theoretical Machine Learning</strong>. I am particularly interested in designing efficient algorithms for sequential decision-making and core geometric optimization problems.</p>
+         
+         
         </div>
       </div>
     </div>
   </section>
 
-  <section id="publications" class="bg-light">
-    <div class="container">
-      <h2 class="text-center mb-5">Research Publications</h2>
-      <div class="row">
-        <div class="col-md-10 mx-auto publication-card">
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">ONLINE EPSILON NET & PIERCING SET FOR GEOMETRIC CONCEPTS</h5>
-              <h6 class="card-subtitle mb-2 text-muted">S. Bhore, D. Dey, and S. Singh</h6>
-              <p class="card-text">
-                The Thirteenth International Conference on Learning Representations (<strong>ICLR '25</strong>), 2025.
-              </p>
-              <a href="https://openreview.net/forum?id=nNiWRRj6r9" class="btn btn-primary" target="_blank">View on OpenReview</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-10 mx-auto publication-card">
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">A CONTRASTIVE EXPLANATION TOOL FOR PLANS IN HYBRID DOMAINS</h5>
-              <h6 class="card-subtitle mb-2 text-muted">D. Dey, M. M. S. Sarwar, R. Ray, and A. Banerjee</h6>
-              <p class="card-text">
-                Proceedings of the 17th Innovations in Software Engineering Conference (<strong>ISEC '24</strong>), Bangalore, India, 2024.
-              </p>
-              <a href="https://doi.org/10.1145/3641399.3641424" class="btn btn-primary" target="_blank">View via DOI</a>
-            </div>
-          </div>
-        </div>
+  <section id="publications">
+    <div class="container content-container">
+      <h3 class="mb-4 border-bottom pb-2">Conference Publications</h3>
+      
+      <div class="mb-4">
+        <a href="https://openreview.net/forum?id=nNiWRRj6r9" class="pub-title" target="_blank">Online Epsilon Net & Piercing Set for Geometric Concepts</a> 
+        (<a href="https://openreview.net/forum?id=nNiWRRj6r9" class="text-secondary" target="_blank">OpenReview</a>)<br>
+        ICLR 2025<br>
+        <span class="text-muted">with Sujoy Bhore, Satyam Singh</span>
+      </div>
+
+      <div class="mb-5">
+        <a href="https://doi.org/10.1145/3641399.3641424" class="pub-title" target="_blank">A Contrastive Explanation Tool for Plans in Hybrid Domains</a> 
+        (<a href="https://doi.org/10.1145/3641399.3641424" class="text-secondary" target="_blank">DOI</a>)<br>
+        ISEC 2024<br>
+        <span class="text-muted">with Mir Md Sajid Sarwar, Rajarshi Ray, Ansuman Banerjee</span>
+      </div>
+
+      <h3 class="mb-4 border-bottom pb-2">Manuscripts</h3>
+      
+      <div class="mb-4">
+        <a href="https://arxiv.org/abs/2605.09454" class="pub-title" target="_blank">Optimal Regret for Single Index Bandits</a> 
+        (<a href="https://arxiv.org/abs/2605.09454" class="text-secondary" target="_blank">arXiv</a>)<br>
+        <span class="text-muted">with Sujoy Bhore, Avishek Ghosh</span>
       </div>
     </div>
   </section>
 
   <section id="education">
-    <div class="container">
-      <h2 class="text-center mb-5">Education</h2>
+    <div class="container content-container">
+      <h3 class="mb-4 border-bottom pb-2">Education</h3>
       <div class="row">
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">Ph.D., IIT Bombay</h5>
-              <h6 class="card-subtitle mb-2 text-muted">2023 – Present</h6>
-              <p class="card-text">
-                <strong>Field:</strong> Online Algorithms and Optimization, Computational Geometry. <br>
-                <strong>Supervisor:</strong> Prof. Sujoy Bhore. <br>
-                <strong>CPL:</strong> 9.1
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">M.Sc., IACS, Kolkata</h5>
-              <h6 class="card-subtitle mb-2 text-muted">2021 – 2023</h6>
-              <p class="card-text">
-                <strong>Field:</strong> Computer Science. <br>
-                <strong>CGPA:</strong> 9.24 <br>
-                <strong>Thesis:</strong> A Contrastive Explanation Tool for Plans in Hybrid Domains. <br>
-                <strong>Award:</strong> Institute Silver Medal for highest CPI (2023).
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">B.Sc., RKMRC, Kolkata</h5>
-              <h6 class="card-subtitle mb-2 text-muted">2018 – 2021</h6>
-              <p class="card-text">
-                <strong>Field:</strong> Computer Science. <br>
-                <strong>CGPA:</strong> 8.55
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="experience" class="bg-light">
-    <div class="container">
-      <h2 class="text-center mb-5">Experience & Professional Service</h2>
-      <div class="row clearfix">
         <div class="col-md-6 mb-4">
-          <h4>Experience</h4>
-          <div class="card mb-3">
-            <div class="card-body">
-              <h5 class="card-title">Summer Student Research Programme</h5>
-              <h6 class="card-subtitle mb-2 text-muted">IISER Kolkata | 2022</h6>
-              <p class="card-text">
-                Under the supervision of Dr. Dwaipayan Roy, Department of Computational and Data Sciences.
-              </p>
-            </div>
-          </div>
-          <h4>Organizing Experience</h4>
-          <div class="card">
-            <div class="card-body">
-              <h5 class="card-title">One-Day Seminar on Computational Geometry and Graph Algorithms</h5>
-              <h6 class="card-subtitle mb-2 text-muted">IIT Bombay | 2024</h6>
-              <p class="card-text">
-                Helped organize the event.
-              </p>
-            </div>
-          </div>
+          <h5 class="mb-1">Ph.D., Computer Science</h5>
+          <strong>IIT Bombay</strong> <span class="text-muted">| 2023 – Present</span><br>
+          <span class="text-muted">CPI: 9.1</span>
         </div>
-        
         <div class="col-md-6 mb-4">
-          <h4>Sub-Reviewer</h4>
-          <ul class="list-group mb-4">
-            <li class="list-group-item"><strong>2025:</strong> ESA, FSTTCS, Discrete & Computational Geometry (DCG)</li>
-            <li class="list-group-item"><strong>2024:</strong> FSTTCS</li>
-          </ul>
-
-          <h4>Conferences & Workshops Attended</h4>
-          <ul class="list-group">
-            <li class="list-group-item">ICLR 2025, Singapore EXPO</li>
-            <li class="list-group-item">IndiCS Seminar 2024, Infosys, Mysore campus</li>
-            <li class="list-group-item">Frontiers of Geometric Algorithms, IISc, Bangalore</li>
-            <li class="list-group-item">FSTTCS, IIIT Hyderabad</li>
-            <li class="list-group-item">ACM WINTER SCHOOL Design, Implementation and Verification of Computer Systems (2023)</li>
-          </ul>
+          <h5 class="mb-1">M.Sc., Computer Science</h5>
+          <strong>IACS, Kolkata</strong> <span class="text-muted">| 2021 – 2023</span><br>
+          <span class="text-muted">CGPA: 9.24</span><br>
+          <strong>Award:</strong> Institute Silver Medal for highest CPI (2023)<br>
+          <strong>Thesis:</strong> A Contrastive Explanation Tool for Plans in Hybrid Domains
         </div>
       </div>
     </div>
   </section>
 
-<section id="contact">
-    <div class="container text-center">
-      <h2 class="mb-4">Get In Touch</h2>
-      <p class="lead">Feel free to reach out for collaborations or questions.</p>
-      <div class="contact-icons my-4">
-        <a href="mailto:23d0365@iitb.ac.in" class="text-dark" title="Email">
-          <i class="fas fa-envelope"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/Linkedin" class="text-dark" title="LinkedIn"> <i class="fab fa-linkedin"></i>
-        </a>
-      </div>
-      
-      <hr class="my-5">
-      
-      
-      <!--<h4>Reference</h4>
-      <p class="lead mb-0"><strong>Prof Sujoy Bhore</strong></p>
-      <p>
-        Assistant Professor, Department of Computer Science & Engineering <br>
-        Indian Institute of Technology (IIT) Bombay <br>
-        <a href="mailto:sujoy@cse.iitb.ac.in">sujoy@cse.iitb.ac.in</a>
-      </p> --> 
-     
+  <section id="news" class="bg-light">
+    <div class="container content-container">
+      <h3 class="mb-4 text-center">Recent News</h3>
+      <ul class="list-unstyled">
+        <li class="mb-3"><span class="news-date">December 2025:</span>Attended <a href ="https://algo.csa.iisc.ac.in/graphworkshop/" target ="_blank"> Frontiers of Graph Algorithms</a>
+ at the Indian Institute of Science (IISc), Bangalore.</li>
+        <li class="mb-3"><span class="news-date">April 2025:</span> Visited Singapore to attend ICLR 2025 at Singapore EXPO.</li>
+        <li class="mb-3"><span class="news-date">2024:</span> Helped organize the <a href="https://sites.google.com/view/geometry-meets-graphs/about?authuser=0" target="_blank">One-Day Seminar on Computational Geometry and Graph Algorithms</a> at IIT Bombay.</li>
+        <li class="mb-3"><span class="news-date">2024:</span> Attended the IndiCS Seminar at Infosys, Mysore campus.</li>
+        <li class="mb-3"><span class="news-date">2023:</span> Attended <a href ="https://algo.csa.iisc.ac.in/geomworkshop/" target ="_blank">Frontiers of Geometric Algorithms</a> at IISc, Bangalore.</li>
+      </ul>
     </div>
   </section>
 
-  <footer class="py-4 bg-dark text-white text-center">
+  <section id="service">
+    <div class="container content-container">
+      <h3 class="mb-4 text-center">Academic Service</h3>
+      <ul class="list-unstyled text-center">
+        <li class="mb-3"><strong>Sub-Reviewer</strong> for ESA (2025), Discrete & Computational Geometry (2025), and FSTTCS (2024, 2025).</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="py-5 text-center">
     <div class="container">
-      <small>&copy; 2025 Devdan Dey. All Rights Reserved.</small>
+      <div class="contact-icons mb-3">
+        <a href="mailto:23d0365@iitb.ac.in" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/Linkedin" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <small class="text-muted">&copy; 2026 Devdan Dey.</small>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
-
 </html>
-
-
-
-
-
